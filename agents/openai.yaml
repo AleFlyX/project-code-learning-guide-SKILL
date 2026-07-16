@@ -1,0 +1,4 @@
+interface:
+  display_name: "代码教学文档"
+  short_description: "Create code-grounded beginner-friendly module guides"
+  default_prompt: "Use $write-code-learning-guide to document this project module with code locations and beginner annotations."
